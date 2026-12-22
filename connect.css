@@ -26,9 +26,10 @@ h2 { font-size: clamp(1.45rem, 4.5vw, 2rem); }
   width: var(--portrait-size); height: var(--portrait-size); aspect-ratio: 1 / 1;
   object-fit: cover; object-position: center; border: 1px solid var(--brand-rule); border-radius: 50%;
 }
-.intro { color: var(--brand-muted); font-size: 1.06rem; line-height: 1.55; margin: 1.35rem 0 1.5rem; max-width: 57ch; }
-.intro--with-proof { margin-bottom: .55rem; }
-.bylines { margin: 0 0 1.5rem; color: var(--brand-navy); font-size: .91rem; line-height: 1.5; }
+.intro, .bylines { color: var(--brand-muted); font-size: 1.06rem; line-height: 1.55; max-width: 57ch; }
+.intro { margin: 1.35rem 0 1.5rem; }
+.intro--with-proof { margin-bottom: .85rem; }
+.bylines { margin: 0 0 1.5rem; }
 .actions { display: grid; gap: .6rem; }
 .action {
   min-height: 3.1rem; border: 1px solid var(--brand-navy); display: flex;
