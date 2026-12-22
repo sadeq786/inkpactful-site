@@ -1,0 +1,35 @@
+/* Inkpactful brand foundation — Momentum, navy / blue / coral.
+   Opt-in stylesheet; existing pages keep their current styles until rebranded. */
+@font-face {
+  font-family: "DM Sans";
+  src: url("dm-sans-regular.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("dm-sans-bold.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("lora-bold.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --brand-navy: #142E55;
+  --brand-blue: #426DB1;
+  --brand-coral: #F58368;
+  --brand-paper: #F9F8F6;
+  --brand-white: #FFFFFF;
+  --brand-muted: #4D5E74;
+  --brand-rule: #D6DEE7;
+  --brand-tint: #EDF2F8;
+  --brand-serif: "Lora", Georgia, serif;
+  --brand-sans: "DM Sans", Arial, sans-serif;
+}
