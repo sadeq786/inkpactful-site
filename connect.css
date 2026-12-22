@@ -55,6 +55,11 @@ h2 { font-size: clamp(1.45rem, 4.5vw, 2rem); }
 .booking p { margin: .75rem 0 1.2rem; color: #E2E9F2; font-size: .98rem; }
 .booking .action { background: white; color: var(--brand-navy); border-color: white; }
 .booking .action:hover { background: var(--brand-tint); }
+.booking--lens { margin-top: 1rem; background: var(--brand-tint); color: var(--brand-navy); border: 1px solid var(--brand-rule); }
+.booking--lens p { color: var(--brand-muted); }
+.booking--lens .action { background: var(--brand-navy); color: var(--brand-white); border-color: var(--brand-navy); }
+.booking--lens .action .arrow { color: var(--brand-coral); }
+.booking--lens .action:hover { background: #0c2140; color: var(--brand-white); }
 footer { border-top: 1px solid var(--brand-rule); color: var(--brand-muted); padding-block: 1.25rem; font-size: .85rem; }
 footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
 footer a { text-underline-offset: .2rem; }
