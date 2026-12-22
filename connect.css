@@ -16,12 +16,16 @@ a:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 4px; }
 .wordmark img { width: clamp(10rem, 46vw, 12rem); height: auto; }
 .home-link { font-size: .875rem; font-weight: 700; text-underline-offset: .2rem; text-decoration-thickness: 1px; white-space: nowrap; }
 main.wrap { padding-top: clamp(2rem, 6vw, 3.25rem); padding-bottom: 2.5rem; }
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) 6.75rem; gap: 1rem; align-items: center; }
+.profile { --portrait-size: 6.75rem; display: grid; grid-template-columns: minmax(0, 1fr) var(--portrait-size); gap: 1rem; align-items: center; }
 h1, h2 { font-family: var(--brand-serif); font-weight: 700; line-height: 1.13; margin: 0; letter-spacing: -.025em; }
 h1 { font-size: clamp(1.9rem, 6vw, 3.1rem); }
 h2 { font-size: clamp(1.45rem, 4.5vw, 2rem); }
 .role { margin: .65rem 0 0; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
-.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--brand-rule); border-radius: .25rem; }
+.portrait {
+  /* Explicit equal dimensions override the HTML image height on every viewport. */
+  width: var(--portrait-size); height: var(--portrait-size); aspect-ratio: 1 / 1;
+  object-fit: cover; object-position: center; border: 1px solid var(--brand-rule); border-radius: 50%;
+}
 .intro { color: var(--brand-muted); font-size: 1.06rem; line-height: 1.55; margin: 1.35rem 0 1.5rem; max-width: 57ch; }
 .actions { display: grid; gap: .6rem; }
 .action {
@@ -55,14 +59,14 @@ footer { border-top: 1px solid var(--brand-rule); color: var(--brand-muted); pad
 footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
 footer a { text-underline-offset: .2rem; }
 @media (min-width: 36rem) {
-  .profile { grid-template-columns: minmax(0, 1fr) 8rem; gap: 2rem; }
+  .profile { --portrait-size: 8rem; gap: 2rem; }
   .actions { grid-template-columns: 1fr 1fr; }
   .action--primary { grid-column: 1/-1; }
   .service-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
   .service-list li:nth-last-child(2) { border-bottom: 1px solid var(--brand-rule); }
 }
 @media (max-width: 350px) {
-  .profile { grid-template-columns: minmax(0, 1fr) 5.75rem; }
+  .profile { --portrait-size: 5.75rem; }
   .site-header .wrap { gap: .5rem; }
   .home-link { font-size: .8rem; }
 }
