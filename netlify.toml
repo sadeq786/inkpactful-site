@@ -40,6 +40,27 @@
   to = "/book.html"
   status = 301
 
+# Permanent printed business-card QR destinations. Keep these paths stable.
+[[redirects]]
+  from = "/connect/shaikh"
+  to = "/connect-shaikh.html"
+  status = 200
+
+[[redirects]]
+  from = "/connect/shaikh/"
+  to = "/connect-shaikh.html"
+  status = 200
+
+[[redirects]]
+  from = "/connect/tasmiha"
+  to = "/connect-tasmiha.html"
+  status = 200
+
+[[redirects]]
+  from = "/connect/tasmiha/"
+  to = "/connect-tasmiha.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -55,5 +76,23 @@
 
 [[headers]]
   for = "/site.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+
+[[headers]]
+  for = "/connect/shaikh.vcf"
+  [headers.values]
+    Content-Type = "text/vcard; charset=utf-8"
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/connect/tasmiha.vcf"
+  [headers.values]
+    Content-Type = "text/vcard; charset=utf-8"
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/assets/brand/*"
   [headers.values]
     Cache-Control = "public, max-age=3600"

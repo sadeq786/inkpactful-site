@@ -34,8 +34,8 @@ const INKPACTFUL = {
   kuficonScriptUrl: "https://script.google.com/macros/s/AKfycbx4VsYSgVl0eVD-dbAd_dD59ro1F2_kKu5R4TYYiA8QHoejSFwqAvZp2X6xECMi2p9G/exec",
 
   /* Optional LinkedIn profiles for the founders. Leave null to hide. */
-  linkedInShaikh: null,
-  linkedInTasmiha: null
+  linkedInShaikh: "https://www.linkedin.com/in/shaikhsrahman/",
+  linkedInTasmiha: "https://www.linkedin.com/in/tasmihakhan/"
 
 };
 
